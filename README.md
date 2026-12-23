@@ -65,7 +65,7 @@ in any application: Notepad, a browser, a terminal, a game, the lock screen.
 | Board | Waveshare RP2040-One (a Raspberry Pi Pico works too) |
 | Cable / port | the RP2040-One plugs straight into a USB-A port |
 | PC | Windows 10 or 11, PowerShell 5.1 (built in) |
-| Software | nothing to install — the release zip bundles CircuitPython 8.0.0 and the `adafruit_hid` library |
+| Software | nothing to install — the release zip bundles CircuitPython 11.0.1 and the `adafruit_hid` library |
 
 ---
 
@@ -86,7 +86,7 @@ in any application: Notepad, a browser, a terminal, a game, the lock screen.
 The installer will:
 
 - find the board (`CIRCUITPY` or `RPI-RP2`) automatically,
-- flash the bundled CircuitPython 8.0.0 if the board is in bootloader mode,
+- flash the bundled CircuitPython 11.0.1 if the board is in bootloader mode,
 - wipe the CIRCUITPY drive and copy the PicoHumanInterface firmware,
 - eject the drive so the board reboots and runs the payload.
 
@@ -109,7 +109,7 @@ writes a line of text).
 
 1. **Flash CircuitPython** (skip if the board already shows a `CIRCUITPY`
    drive). Unplug the board, hold **BOOTSEL**, plug it in, release. Copy
-   `circuitpython-raspberry_pi_pico-8.0.0.uf2` (from the release zip or from
+   `circuitpython-raspberry_pi_pico-11.0.1.uf2` (from the release zip or from
    [circuitpython.org/board/raspberry_pi_pico](https://circuitpython.org/board/raspberry_pi_pico/))
    onto the `RPI-RP2` drive. The board reboots and a `CIRCUITPY` drive appears.
 2. **Copy the firmware** from the `firmware\` folder of this repository onto
@@ -283,7 +283,7 @@ PicoHumanInterface/
   installer/
     install.ps1             the installer (PowerShell)
     install.bat             double-click launcher
-    circuitpython-raspberry_pi_pico-8.0.0.uf2
+    circuitpython-raspberry_pi_pico-11.0.1.uf2
   tools/
     build-release.ps1       builds dist/PicoHumanInterface-installer.zip
   dist/                     release zip (built by the script above)
@@ -305,7 +305,7 @@ This creates `dist\PicoHumanInterface-installer.zip` containing:
 PicoHumanInterface-installer\
   install.bat
   install.ps1
-  circuitpython-raspberry_pi_pico-8.0.0.uf2
+  circuitpython-raspberry_pi_pico-11.0.1.uf2
   firmware\
     boot.py
     code.py

@@ -8,7 +8,7 @@
         PicoHumanInterface-installer\
           install.bat
           install.ps1
-          circuitpython-raspberry_pi_pico-8.0.0.uf2
+          circuitpython-raspberry_pi_pico-11.0.1.uf2
           firmware\...
           README.md
           LICENSE
@@ -34,7 +34,7 @@ New-Item -ItemType Directory -Path $StageDir -Force | Out-Null
 # Installer files.
 Copy-Item (Join-Path $RepoRoot "installer\install.ps1") $StageDir
 Copy-Item (Join-Path $RepoRoot "installer\install.bat") $StageDir
-Copy-Item (Join-Path $RepoRoot "installer\circuitpython-raspberry_pi_pico-8.0.0.uf2") $StageDir
+Copy-Item (Join-Path $RepoRoot "installer\circuitpython-raspberry_pi_pico-11.0.1.uf2") $StageDir
 
 # Firmware files.
 $firmwareStage = Join-Path $StageDir "firmware"

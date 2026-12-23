@@ -53,9 +53,9 @@ if (-not (Test-Path $FirmwareDir)) {
     $FirmwareDir = Join-Path (Split-Path -Parent $ScriptDir) "firmware"
 }
 
-$Uf2File = Join-Path $ScriptDir "circuitpython-raspberry_pi_pico-8.0.0.uf2"
+$Uf2File = Join-Path $ScriptDir "circuitpython-raspberry_pi_pico-11.0.1.uf2"
 if (-not (Test-Path $Uf2File)) {
-    $Uf2File = Join-Path (Split-Path -Parent $ScriptDir) "installer\circuitpython-raspberry_pi_pico-8.0.0.uf2"
+    $Uf2File = Join-Path (Split-Path -Parent $ScriptDir) "installer\circuitpython-raspberry_pi_pico-11.0.1.uf2"
 }
 
 # Files that make up the firmware on the board.
