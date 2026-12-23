@@ -1,0 +1,15 @@
+# payload — what the board types when it powers up.
+# Plain English, one action per line. Lines starting with # are ignored.
+# Edit this file on the CIRCUITPY drive, save, then press the button (GP22)
+# or unplug/replug the board to run it.
+
+# Open the Run dialog and start Notepad.
+press Windows + R
+wait 700 ms
+type "notepad"
+press Enter
+wait 1.5 s
+
+# Type a message.
+type "Hello! This text was typed by the RP2040-One acting as a USB keyboard."
+press Enter

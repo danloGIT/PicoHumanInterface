@@ -1,0 +1,10 @@
+# Keep the firmware files byte-for-byte as written (CircuitPython reads them
+# as-is; CRLF line endings are fine but LF keeps the diff clean).
+*.py text eol=lf
+payload text eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.md text eol=lf
+*.uf2 binary
+*.mpy binary
+*.zip binary

@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build output
+dist/_test/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
